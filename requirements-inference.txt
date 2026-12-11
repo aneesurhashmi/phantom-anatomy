@@ -1,0 +1,9 @@
+# Shared runner libraries for model-specific environments.
+# Keep each model's numerical and Torch pins in its own specification.
+matplotlib
+nibabel
+numpy
+Pillow
+python-dotenv>=1,<2
+scipy
+tqdm

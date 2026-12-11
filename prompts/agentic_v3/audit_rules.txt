@@ -1,0 +1,23 @@
+# findings_grounding
+
+The question names a definite positive abnormal finding, supplies no organ, anatomical region, side, or finer location that reveals its answer, and asks for the associated organ or anatomical structure. The finding must be identifiable across the supplied facts and plausibly occur in multiple anatomies. Inherently organ-specific findings such as cardiomegaly, pleural effusion, or atelectasis cannot test organ-level grounding. Generic nodules, masses, cysts, and calcifications can qualify. Determine organ specificity from the finding named in the question, not from anatomical details in its supporting facts or evidence; the evidence must name the answer anatomy to support the answer. For example, "a few millimetric nonspecific nodules" does not inherently name a lung or any other organ, even when the source describes lung nodules. "Nonspecific" describes characterization, not uncertain presence: a definitely present observation remains definite. Preserve clinically essential descriptors rather than disguising an organ-specific finding. The answer gives the supported structure, including side when relevant.
+
+# anatomy_status
+
+The question supplies a supported anatomy or assessed dimension and neutrally requests its findings or status without supplying the target pathology. Present, absent, normal, and uncertain facts may support this type. The answer includes every relevant present or uncertain observation visible within the actual supplied scope, preserving uncertainty. If none occurs, only explicit normal or negative observations may support the answer. Specific negatives or normal dimensions must not become global normality. Respect partial assessment and cite all required facts. Derive the scope from the question, not the anatomical_object category alone.
+
+# laterality:side_identification
+
+The question names a definite present finding, supplies or clearly constrains a paired anatomical scope, and asks which side or member contains the finding. Left-lung facts use the Left lung group and right-lung facts use the Right lung group; kidneys, adrenal glands, side-specific bones, and explicitly paired lower airways can also qualify. Determine the supported side from the fact statement, sub_anatomy, and evidence; the question may name the paired parent. The finding may be organ-specific, descriptive, mild, or expressed with the accepted report's terminology. Require explicit support for the answer side, not a normal contralateral observation. Do not infer only, unilateral, exclusive, or opposite-side absence. Naming the paired anatomy is necessary context; naming the hidden answer side in the question is leakage.
+
+# laterality:involvement_pattern
+
+The question names the same definite positive finding and asks whether it affects one side or both sides of an eligible paired anatomy. Bilateral involvement needs an explicit bilateral statement or supported matching observations on both sides. Unilateral involvement needs an explicit unilateral statement or matching positive and contralateral negative findings. Positive evidence on one side with silence about the other is insufficient. A unilateral answer identifies the affected side. Preserve the finding and scope; do not treat side identification as evidence of exclusivity.
+
+# laterality:side_comparison
+
+The question compares the same definite positive finding and attribute across sides of an eligible paired anatomy. Require an explicit comparison or directly comparable measurements that determine the answer. Explicit equality can support equality. Bilateral presence alone does not establish which side is greater. Narrative length and noncomparable descriptions do not establish burden. One fact can supply an explicit bilateral comparison. The question must not disclose the comparison outcome.
+
+# sub_anatomy_localization
+
+The question supplies a definite present finding and its supported parent anatomy, then asks for an explicitly supported finer internal location. Organ-specific and descriptive findings are eligible. Lobes, segments, poles, vertebral levels, and explicitly stated central/peripheral or proximal/distal positions can qualify. Left/right alone is laterality, even when it appears in sub_anatomy. Supplied right kidney is legitimate context for asking upper/lower pole; revealing the requested pole would be leakage. Do not demand finer granularity than the evidence supports. Include all matching supported locations within the requested scope, preserving target identity and references.

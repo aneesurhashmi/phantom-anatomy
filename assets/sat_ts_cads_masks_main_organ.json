@@ -1,0 +1,2773 @@
+{
+  "Left lung": {
+    "full_mask": {
+      "left lung": {
+        "SAT": [],
+        "TS": [],
+        "CADS": []
+      }
+    },
+    "sub_organs": {
+      "lower lobe": {
+        "full_mask": {
+          "left lower lung lobe": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "lung_lower_lobe_left",
+                "id": 11
+              }
+            ],
+            "CADS": [
+              {
+                "name": "lung_lower_lobe_left",
+                "id": 14
+              }
+            ]
+          }
+        },
+        "sub_organs": {}
+      },
+      "upper lobe": {
+        "full_mask": {
+          "left upper lung lobe": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "lung_upper_lobe_left",
+                "id": 10
+              }
+            ],
+            "CADS": [
+              {
+                "name": "lung_upper_lobe_left",
+                "id": 13
+              }
+            ]
+          }
+        },
+        "sub_organs": {}
+      }
+    }
+  },
+  "Right lung": {
+    "full_mask": {
+      "right lung": {
+        "SAT": [],
+        "TS": [],
+        "CADS": []
+      }
+    },
+    "sub_organs": {
+      "lower lobe": {
+        "full_mask": {
+          "right lower lung lobe": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "lung_lower_lobe_right",
+                "id": 14
+              }
+            ],
+            "CADS": [
+              {
+                "name": "lung_lower_lobe_right",
+                "id": 17
+              }
+            ]
+          }
+        },
+        "sub_organs": {}
+      },
+      "middle lobe": {
+        "full_mask": {
+          "right middle lung lobe": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "lung_middle_lobe_right",
+                "id": 13
+              }
+            ],
+            "CADS": [
+              {
+                "name": "lung_middle_lobe_right",
+                "id": 16
+              }
+            ]
+          }
+        },
+        "sub_organs": {}
+      },
+      "upper lobe": {
+        "full_mask": {
+          "right upper lung lobe": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "lung_upper_lobe_right",
+                "id": 12
+              }
+            ],
+            "CADS": [
+              {
+                "name": "lung_upper_lobe_right",
+                "id": 15
+              }
+            ]
+          }
+        },
+        "sub_organs": {}
+      }
+    }
+  },
+  "Pleura": {
+    "full_mask": {
+      "pleura": {
+        "SAT": [
+          {
+            "name": "pleura",
+            "id": 188
+          }
+        ],
+        "TS": [],
+        "CADS": []
+      }
+    },
+    "sub_organs": {}
+  },
+  "Lower airways": {
+    "full_mask": {
+      "bronchi": {
+        "SAT": [
+          {
+            "name": "bronchie",
+            "id": 13
+          }
+        ],
+        "TS": [],
+        "CADS": []
+      },
+      "trachea": {
+        "SAT": [],
+        "TS": [
+          {
+            "name": "trachea",
+            "id": 16
+          }
+        ],
+        "CADS": [
+          {
+            "name": "trachea",
+            "id": 43
+          }
+        ]
+      }
+    },
+    "sub_organs": {
+      "bronchi": {
+        "full_mask": {
+          "bronchi": {
+            "SAT": [
+              {
+                "name": "bronchie",
+                "id": 13
+              }
+            ],
+            "TS": [],
+            "CADS": []
+          }
+        },
+        "sub_organs": {}
+      },
+      "trachea": {
+        "full_mask": {
+          "trachea": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "trachea",
+                "id": 16
+              }
+            ],
+            "CADS": [
+              {
+                "name": "trachea",
+                "id": 43
+              }
+            ]
+          }
+        },
+        "sub_organs": {}
+      }
+    }
+  },
+  "Heart": {
+    "full_mask": {
+      "heart": {
+        "SAT": [],
+        "TS": [
+          {
+            "name": "heart",
+            "id": 51
+          }
+        ],
+        "CADS": [
+          {
+            "name": "heart",
+            "id": 107
+          }
+        ]
+      }
+    },
+    "sub_organs": {
+      "atria": {
+        "full_mask": {
+          "heart atrium": {
+            "SAT": [],
+            "TS": [],
+            "CADS": []
+          }
+        },
+        "sub_organs": {
+          "left atrium": {
+            "full_mask": {
+              "left heart atrium": {
+                "SAT": [],
+                "TS": [],
+                "CADS": [
+                  {
+                    "name": "heart_atrium_left",
+                    "id": 45
+                  }
+                ]
+              }
+            },
+            "sub_organs": {}
+          },
+          "right atrium": {
+            "full_mask": {
+              "right heart atrium": {
+                "SAT": [],
+                "TS": [],
+                "CADS": [
+                  {
+                    "name": "heart_atrium_right",
+                    "id": 47
+                  }
+                ]
+              }
+            },
+            "sub_organs": {}
+          }
+        }
+      },
+      "myocardium": {
+        "full_mask": {
+          "heart myocardium": {
+            "SAT": [],
+            "TS": [],
+            "CADS": [
+              {
+                "name": "heart_myocardium",
+                "id": 44
+              }
+            ]
+          }
+        },
+        "sub_organs": {}
+      },
+      "tissue": {
+        "full_mask": {
+          "heart tissue": {
+            "SAT": [],
+            "TS": [],
+            "CADS": []
+          }
+        },
+        "sub_organs": {}
+      },
+      "ventricles": {
+        "full_mask": {
+          "heart ventricle": {
+            "SAT": [],
+            "TS": [],
+            "CADS": []
+          }
+        },
+        "sub_organs": {
+          "left ventricle": {
+            "full_mask": {
+              "left heart ventricle": {
+                "SAT": [],
+                "TS": [],
+                "CADS": [
+                  {
+                    "name": "heart_ventricle_left",
+                    "id": 46
+                  }
+                ]
+              }
+            },
+            "sub_organs": {}
+          },
+          "right ventricle": {
+            "full_mask": {
+              "right heart ventricle": {
+                "SAT": [],
+                "TS": [],
+                "CADS": [
+                  {
+                    "name": "heart_ventricle_right",
+                    "id": 48
+                  }
+                ]
+              }
+            },
+            "sub_organs": {}
+          }
+        }
+      },
+      "left atrial appendage": {
+        "full_mask": {
+          "left atrial appendage": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "atrial_appendage_left",
+                "id": 61
+              }
+            ],
+            "CADS": []
+          }
+        },
+        "sub_organs": {}
+      }
+    }
+  },
+  "Pericardium": {
+    "full_mask": {
+      "pericardium": {
+        "SAT": [],
+        "TS": [],
+        "CADS": [
+          {
+            "name": "pericardium",
+            "id": 164
+          }
+        ]
+      }
+    },
+    "sub_organs": {}
+  },
+  "Great vessels": {
+    "full_mask": {
+      "aorta": {
+        "SAT": [],
+        "TS": [
+          {
+            "name": "aorta",
+            "id": 52
+          }
+        ],
+        "CADS": [
+          {
+            "name": "aorta",
+            "id": 7
+          }
+        ]
+      },
+      "brachiocephalic trunk": {
+        "SAT": [],
+        "TS": [
+          {
+            "name": "brachiocephalic_trunk",
+            "id": 54
+          }
+        ],
+        "CADS": []
+      },
+      "brachiocephalic vein": {
+        "SAT": [],
+        "TS": [],
+        "CADS": []
+      },
+      "inferior vena cava": {
+        "SAT": [],
+        "TS": [
+          {
+            "name": "inferior_vena_cava",
+            "id": 63
+          }
+        ],
+        "CADS": [
+          {
+            "name": "inferior_vena_cava",
+            "id": 8
+          }
+        ]
+      },
+      "subclavian artery": {
+        "SAT": [],
+        "TS": [],
+        "CADS": []
+      },
+      "pulmonary artery": {
+        "SAT": [],
+        "TS": [],
+        "CADS": [
+          {
+            "name": "pulmonary_artery",
+            "id": 49
+          }
+        ]
+      },
+      "pulmonary vein": {
+        "SAT": [],
+        "TS": [
+          {
+            "name": "pulmonary_vein",
+            "id": 53
+          }
+        ],
+        "CADS": []
+      },
+      "superior vena cava": {
+        "SAT": [],
+        "TS": [
+          {
+            "name": "superior_vena_cava",
+            "id": 62
+          }
+        ],
+        "CADS": []
+      }
+    },
+    "sub_organs": {
+      "aorta": {
+        "full_mask": {
+          "aorta": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "aorta",
+                "id": 52
+              }
+            ],
+            "CADS": [
+              {
+                "name": "aorta",
+                "id": 7
+              }
+            ]
+          }
+        },
+        "sub_organs": {
+          "ascending aorta": {
+            "full_mask": {
+              "ascending aorta": {
+                "SAT": [],
+                "TS": [],
+                "CADS": []
+              }
+            },
+            "sub_organs": {}
+          }
+        }
+      },
+      "brachiocephalic trunk": {
+        "full_mask": {
+          "brachiocephalic trunk": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "brachiocephalic_trunk",
+                "id": 54
+              }
+            ],
+            "CADS": []
+          }
+        },
+        "sub_organs": {}
+      },
+      "brachiocephalic veins": {
+        "full_mask": {
+          "brachiocephalic vein": {
+            "SAT": [],
+            "TS": [],
+            "CADS": []
+          }
+        },
+        "sub_organs": {
+          "left brachiocephalic vein": {
+            "full_mask": {
+              "left brachiocephalic vein": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "brachiocephalic_vein_left",
+                    "id": 59
+                  }
+                ],
+                "CADS": []
+              }
+            },
+            "sub_organs": {}
+          },
+          "right brachiocephalic vein": {
+            "full_mask": {
+              "right brachiocephalic vein": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "brachiocephalic_vein_right",
+                    "id": 60
+                  }
+                ],
+                "CADS": []
+              }
+            },
+            "sub_organs": {}
+          }
+        }
+      },
+      "inferior vena cava": {
+        "full_mask": {
+          "inferior vena cava": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "inferior_vena_cava",
+                "id": 63
+              }
+            ],
+            "CADS": [
+              {
+                "name": "inferior_vena_cava",
+                "id": 8
+              }
+            ]
+          }
+        },
+        "sub_organs": {}
+      },
+      "subclavian arteries": {
+        "full_mask": {
+          "subclavian artery": {
+            "SAT": [],
+            "TS": [],
+            "CADS": []
+          }
+        },
+        "sub_organs": {
+          "left subclavian artery": {
+            "full_mask": {
+              "left subclavian artery": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "subclavian_artery_left",
+                    "id": 56
+                  }
+                ],
+                "CADS": []
+              }
+            },
+            "sub_organs": {}
+          },
+          "right subclavian artery": {
+            "full_mask": {
+              "right subclavian artery": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "subclavian_artery_right",
+                    "id": 55
+                  }
+                ],
+                "CADS": []
+              }
+            },
+            "sub_organs": {}
+          }
+        }
+      },
+      "pulmonary artery": {
+        "full_mask": {
+          "pulmonary artery": {
+            "SAT": [],
+            "TS": [],
+            "CADS": [
+              {
+                "name": "pulmonary_artery",
+                "id": 49
+              }
+            ]
+          }
+        },
+        "sub_organs": {}
+      },
+      "pulmonary vein": {
+        "full_mask": {
+          "pulmonary vein": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "pulmonary_vein",
+                "id": 53
+              }
+            ],
+            "CADS": []
+          }
+        },
+        "sub_organs": {}
+      },
+      "superior vena cava": {
+        "full_mask": {
+          "superior vena cava": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "superior_vena_cava",
+                "id": 62
+              }
+            ],
+            "CADS": []
+          }
+        },
+        "sub_organs": {}
+      }
+    }
+  },
+  "Mediastinal lymph nodes": {
+    "full_mask": {
+      "mediastinal tissue": {
+        "SAT": [
+          {
+            "name": "mediastinal tissue",
+            "id": 189
+          }
+        ],
+        "TS": [],
+        "CADS": []
+      }
+    },
+    "sub_organs": {}
+  },
+  "Thymus": {
+    "full_mask": {
+      "thymus": {
+        "SAT": [
+          {
+            "name": "thymus",
+            "id": 106
+          }
+        ],
+        "TS": [],
+        "CADS": []
+      }
+    },
+    "sub_organs": {}
+  },
+  "Thoracic esophagus": {
+    "full_mask": {
+      "esophagus": {
+        "SAT": [],
+        "TS": [
+          {
+            "name": "esophagus",
+            "id": 15
+          }
+        ],
+        "CADS": [
+          {
+            "name": "esophagus",
+            "id": 42
+          }
+        ]
+      }
+    },
+    "sub_organs": {}
+  },
+  "Bones": {
+    "full_mask": {
+      "bone": {
+        "SAT": [],
+        "TS": [],
+        "CADS": [
+          {
+            "name": "bones",
+            "id": 162
+          }
+        ]
+      }
+    },
+    "sub_organs": {
+      "vertebrae": {
+        "full_mask": {
+          "vertebrae": {
+            "SAT": [],
+            "TS": [],
+            "CADS": []
+          }
+        },
+        "sub_organs": {
+          "cervical vertebrae": {
+            "full_mask": {
+              "cervical vertebrae": {
+                "SAT": [],
+                "TS": [],
+                "CADS": []
+              }
+            },
+            "sub_organs": {
+              "vertebra 1": {
+                "full_mask": {
+                  "cervical vertebrae 1": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_C1",
+                        "id": 50
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_C1",
+                        "id": 41
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 2": {
+                "full_mask": {
+                  "cervical vertebrae 2": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_C2",
+                        "id": 49
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_C2",
+                        "id": 40
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 3": {
+                "full_mask": {
+                  "cervical vertebrae 3": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_C3",
+                        "id": 48
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_C3",
+                        "id": 39
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 4": {
+                "full_mask": {
+                  "cervical vertebrae 4": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_C4",
+                        "id": 47
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_C4",
+                        "id": 38
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 5": {
+                "full_mask": {
+                  "cervical vertebrae 5": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_C5",
+                        "id": 46
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_C5",
+                        "id": 37
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 6": {
+                "full_mask": {
+                  "cervical vertebrae 6": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_C6",
+                        "id": 45
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_C6",
+                        "id": 36
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 7": {
+                "full_mask": {
+                  "cervical vertebrae 7": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_C7",
+                        "id": 44
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_C7",
+                        "id": 35
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              }
+            }
+          },
+          "lumbar vertebrae": {
+            "full_mask": {
+              "lumbar vertebrae": {
+                "SAT": [],
+                "TS": [],
+                "CADS": []
+              }
+            },
+            "sub_organs": {
+              "vertebra 1": {
+                "full_mask": {
+                  "lumbar vertebrae 1": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_L1",
+                        "id": 31
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_L1",
+                        "id": 22
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 2": {
+                "full_mask": {
+                  "lumbar vertebrae 2": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_L2",
+                        "id": 30
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_L2",
+                        "id": 21
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 3": {
+                "full_mask": {
+                  "lumbar vertebrae 3": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_L3",
+                        "id": 29
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_L3",
+                        "id": 20
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 4": {
+                "full_mask": {
+                  "lumbar vertebrae 4": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_L4",
+                        "id": 28
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_L4",
+                        "id": 19
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 5": {
+                "full_mask": {
+                  "lumbar vertebrae 5": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_L5",
+                        "id": 27
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_L5",
+                        "id": 18
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              }
+            }
+          },
+          "sacral vertebrae": {
+            "full_mask": {
+              "sacral vertebrae": {
+                "SAT": [],
+                "TS": [],
+                "CADS": []
+              }
+            },
+            "sub_organs": {
+              "vertebra 1": {
+                "full_mask": {
+                  "sacral vertebrae 1": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_S1",
+                        "id": 26
+                      }
+                    ],
+                    "CADS": []
+                  }
+                },
+                "sub_organs": {}
+              }
+            }
+          },
+          "thoracic vertebrae": {
+            "full_mask": {
+              "thoracic vertebrae": {
+                "SAT": [],
+                "TS": [],
+                "CADS": []
+              }
+            },
+            "sub_organs": {
+              "vertebra 1": {
+                "full_mask": {
+                  "thoracic vertebrae 1": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_T1",
+                        "id": 43
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_T1",
+                        "id": 34
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 10": {
+                "full_mask": {
+                  "thoracic vertebrae 10": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_T10",
+                        "id": 34
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_T10",
+                        "id": 25
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 11": {
+                "full_mask": {
+                  "thoracic vertebrae 11": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_T11",
+                        "id": 33
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_T11",
+                        "id": 24
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 12": {
+                "full_mask": {
+                  "thoracic vertebrae 12": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_T12",
+                        "id": 32
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_T12",
+                        "id": 23
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 2": {
+                "full_mask": {
+                  "thoracic vertebrae 2": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_T2",
+                        "id": 42
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_T2",
+                        "id": 33
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 3": {
+                "full_mask": {
+                  "thoracic vertebrae 3": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_T3",
+                        "id": 41
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_T3",
+                        "id": 32
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 4": {
+                "full_mask": {
+                  "thoracic vertebrae 4": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_T4",
+                        "id": 40
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_T4",
+                        "id": 31
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 5": {
+                "full_mask": {
+                  "thoracic vertebrae 5": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_T5",
+                        "id": 39
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_T5",
+                        "id": 30
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 6": {
+                "full_mask": {
+                  "thoracic vertebrae 6": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_T6",
+                        "id": 38
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_T6",
+                        "id": 29
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 7": {
+                "full_mask": {
+                  "thoracic vertebrae 7": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_T7",
+                        "id": 37
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_T7",
+                        "id": 28
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 8": {
+                "full_mask": {
+                  "thoracic vertebrae 8": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_T8",
+                        "id": 36
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_T8",
+                        "id": 27
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "vertebra 9": {
+                "full_mask": {
+                  "thoracic vertebrae 9": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "vertebrae_T9",
+                        "id": 35
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "vertebrae_T9",
+                        "id": 26
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              }
+            }
+          }
+        }
+      },
+      "clavicles": {
+        "full_mask": {
+          "clavicle": {
+            "SAT": [],
+            "TS": [],
+            "CADS": []
+          }
+        },
+        "sub_organs": {
+          "left clavicle": {
+            "full_mask": {
+              "left clavicle": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "clavicula_left",
+                    "id": 73
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "clavicula_left",
+                    "id": 64
+                  }
+                ]
+              }
+            },
+            "sub_organs": {}
+          },
+          "right clavicle": {
+            "full_mask": {
+              "right clavicle": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "clavicula_right",
+                    "id": 74
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "clavicula_right",
+                    "id": 65
+                  }
+                ]
+              }
+            },
+            "sub_organs": {}
+          }
+        }
+      },
+      "bone tissue": {
+        "full_mask": {
+          "compact bone": {
+            "SAT": [],
+            "TS": [],
+            "CADS": [
+              {
+                "name": "compact bone",
+                "id": 125
+              }
+            ]
+          },
+          "spongy bone": {
+            "SAT": [],
+            "TS": [],
+            "CADS": [
+              {
+                "name": "spongy bone",
+                "id": 126
+              }
+            ]
+          }
+        },
+        "sub_organs": {
+          "compact bone": {
+            "full_mask": {
+              "compact bone": {
+                "SAT": [],
+                "TS": [],
+                "CADS": [
+                  {
+                    "name": "compact bone",
+                    "id": 125
+                  }
+                ]
+              }
+            },
+            "sub_organs": {}
+          },
+          "spongy bone": {
+            "full_mask": {
+              "spongy bone": {
+                "SAT": [],
+                "TS": [],
+                "CADS": [
+                  {
+                    "name": "spongy bone",
+                    "id": 126
+                  }
+                ]
+              }
+            },
+            "sub_organs": {}
+          }
+        }
+      },
+      "head bones": {
+        "full_mask": {
+          "eustachian tube bone": {
+            "SAT": [],
+            "TS": [],
+            "CADS": []
+          },
+          "mandible": {
+            "SAT": [],
+            "TS": [],
+            "CADS": [
+              {
+                "name": "OAR_Bone_Mandible",
+                "id": 132
+              }
+            ]
+          },
+          "mastoid process": {
+            "SAT": [],
+            "TS": [],
+            "CADS": []
+          },
+          "skull": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "skull",
+                "id": 91
+              }
+            ],
+            "CADS": []
+          }
+        },
+        "sub_organs": {
+          "eustachian tube bone": {
+            "full_mask": {
+              "eustachian tube bone": {
+                "SAT": [],
+                "TS": [],
+                "CADS": []
+              }
+            },
+            "sub_organs": {}
+          },
+          "mandible": {
+            "full_mask": {
+              "mandible": {
+                "SAT": [],
+                "TS": [],
+                "CADS": [
+                  {
+                    "name": "OAR_Bone_Mandible",
+                    "id": 132
+                  }
+                ]
+              }
+            },
+            "sub_organs": {}
+          },
+          "mastoid process": {
+            "full_mask": {
+              "mastoid process": {
+                "SAT": [],
+                "TS": [],
+                "CADS": []
+              }
+            },
+            "sub_organs": {}
+          },
+          "skull": {
+            "full_mask": {
+              "skull": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "skull",
+                    "id": 91
+                  }
+                ],
+                "CADS": []
+              }
+            },
+            "sub_organs": {}
+          }
+        }
+      },
+      "femurs": {
+        "full_mask": {
+          "femur": {
+            "SAT": [],
+            "TS": [],
+            "CADS": []
+          }
+        },
+        "sub_organs": {
+          "femoral head (unsided)": {
+            "full_mask": {
+              "femoral head": {
+                "SAT": [],
+                "TS": [],
+                "CADS": []
+              }
+            },
+            "sub_organs": {}
+          },
+          "left femur": {
+            "full_mask": {
+              "left femur": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "femur_left",
+                    "id": 75
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "femur_left",
+                    "id": 66
+                  }
+                ]
+              }
+            },
+            "sub_organs": {
+              "femoral head": {
+                "full_mask": {
+                  "left femoral head": {
+                    "SAT": [],
+                    "TS": [],
+                    "CADS": []
+                  }
+                },
+                "sub_organs": {}
+              }
+            }
+          },
+          "right femur": {
+            "full_mask": {
+              "right femur": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "femur_right",
+                    "id": 76
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "femur_right",
+                    "id": 67
+                  }
+                ]
+              }
+            },
+            "sub_organs": {
+              "femoral head": {
+                "full_mask": {
+                  "right femoral head": {
+                    "SAT": [],
+                    "TS": [],
+                    "CADS": []
+                  }
+                },
+                "sub_organs": {}
+              }
+            }
+          }
+        }
+      },
+      "humeri": {
+        "full_mask": {
+          "humerus": {
+            "SAT": [],
+            "TS": [],
+            "CADS": []
+          }
+        },
+        "sub_organs": {
+          "left humerus": {
+            "full_mask": {
+              "left humerus": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "humerus_left",
+                    "id": 69
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "humerus_left",
+                    "id": 60
+                  }
+                ]
+              }
+            },
+            "sub_organs": {}
+          },
+          "right humerus": {
+            "full_mask": {
+              "right humerus": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "humerus_right",
+                    "id": 70
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "humerus_right",
+                    "id": 61
+                  }
+                ]
+              }
+            },
+            "sub_organs": {}
+          }
+        }
+      },
+      "ribs": {
+        "full_mask": {
+          "rib": {
+            "SAT": [],
+            "TS": [],
+            "CADS": []
+          }
+        },
+        "sub_organs": {
+          "left ribs": {
+            "full_mask": {
+              "left rib 1": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_left_1",
+                    "id": 92
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_left_1",
+                    "id": 81
+                  }
+                ]
+              },
+              "left rib 10": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_left_10",
+                    "id": 101
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_left_10",
+                    "id": 90
+                  }
+                ]
+              },
+              "left rib 11": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_left_11",
+                    "id": 102
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_left_11",
+                    "id": 91
+                  }
+                ]
+              },
+              "left rib 12": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_left_12",
+                    "id": 103
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_left_12",
+                    "id": 92
+                  }
+                ]
+              },
+              "left rib 2": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_left_2",
+                    "id": 93
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_left_2",
+                    "id": 82
+                  }
+                ]
+              },
+              "left rib 3": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_left_3",
+                    "id": 94
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_left_3",
+                    "id": 83
+                  }
+                ]
+              },
+              "left rib 4": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_left_4",
+                    "id": 95
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_left_4",
+                    "id": 84
+                  }
+                ]
+              },
+              "left rib 5": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_left_5",
+                    "id": 96
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_left_5",
+                    "id": 85
+                  }
+                ]
+              },
+              "left rib 6": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_left_6",
+                    "id": 97
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_left_6",
+                    "id": 86
+                  }
+                ]
+              },
+              "left rib 7": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_left_7",
+                    "id": 98
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_left_7",
+                    "id": 87
+                  }
+                ]
+              },
+              "left rib 8": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_left_8",
+                    "id": 99
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_left_8",
+                    "id": 88
+                  }
+                ]
+              },
+              "left rib 9": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_left_9",
+                    "id": 100
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_left_9",
+                    "id": 89
+                  }
+                ]
+              }
+            },
+            "sub_organs": {
+              "rib 1": {
+                "full_mask": {
+                  "left rib 1": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_left_1",
+                        "id": 92
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_left_1",
+                        "id": 81
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 10": {
+                "full_mask": {
+                  "left rib 10": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_left_10",
+                        "id": 101
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_left_10",
+                        "id": 90
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 11": {
+                "full_mask": {
+                  "left rib 11": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_left_11",
+                        "id": 102
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_left_11",
+                        "id": 91
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 12": {
+                "full_mask": {
+                  "left rib 12": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_left_12",
+                        "id": 103
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_left_12",
+                        "id": 92
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 2": {
+                "full_mask": {
+                  "left rib 2": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_left_2",
+                        "id": 93
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_left_2",
+                        "id": 82
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 3": {
+                "full_mask": {
+                  "left rib 3": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_left_3",
+                        "id": 94
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_left_3",
+                        "id": 83
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 4": {
+                "full_mask": {
+                  "left rib 4": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_left_4",
+                        "id": 95
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_left_4",
+                        "id": 84
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 5": {
+                "full_mask": {
+                  "left rib 5": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_left_5",
+                        "id": 96
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_left_5",
+                        "id": 85
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 6": {
+                "full_mask": {
+                  "left rib 6": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_left_6",
+                        "id": 97
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_left_6",
+                        "id": 86
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 7": {
+                "full_mask": {
+                  "left rib 7": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_left_7",
+                        "id": 98
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_left_7",
+                        "id": 87
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 8": {
+                "full_mask": {
+                  "left rib 8": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_left_8",
+                        "id": 99
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_left_8",
+                        "id": 88
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 9": {
+                "full_mask": {
+                  "left rib 9": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_left_9",
+                        "id": 100
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_left_9",
+                        "id": 89
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              }
+            }
+          },
+          "right ribs": {
+            "full_mask": {
+              "right rib 1": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_right_1",
+                    "id": 104
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_right_1",
+                    "id": 93
+                  }
+                ]
+              },
+              "right rib 10": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_right_10",
+                    "id": 113
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_right_10",
+                    "id": 102
+                  }
+                ]
+              },
+              "right rib 11": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_right_11",
+                    "id": 114
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_right_11",
+                    "id": 103
+                  }
+                ]
+              },
+              "right rib 12": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_right_12",
+                    "id": 115
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_right_12",
+                    "id": 104
+                  }
+                ]
+              },
+              "right rib 2": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_right_2",
+                    "id": 105
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_right_2",
+                    "id": 94
+                  }
+                ]
+              },
+              "right rib 3": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_right_3",
+                    "id": 106
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_right_3",
+                    "id": 95
+                  }
+                ]
+              },
+              "right rib 4": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_right_4",
+                    "id": 107
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_right_4",
+                    "id": 96
+                  }
+                ]
+              },
+              "right rib 5": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_right_5",
+                    "id": 108
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_right_5",
+                    "id": 97
+                  }
+                ]
+              },
+              "right rib 6": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_right_6",
+                    "id": 109
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_right_6",
+                    "id": 98
+                  }
+                ]
+              },
+              "right rib 7": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_right_7",
+                    "id": 110
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_right_7",
+                    "id": 99
+                  }
+                ]
+              },
+              "right rib 8": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_right_8",
+                    "id": 111
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_right_8",
+                    "id": 100
+                  }
+                ]
+              },
+              "right rib 9": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "rib_right_9",
+                    "id": 112
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "rib_right_9",
+                    "id": 101
+                  }
+                ]
+              }
+            },
+            "sub_organs": {
+              "rib 1": {
+                "full_mask": {
+                  "right rib 1": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_right_1",
+                        "id": 104
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_right_1",
+                        "id": 93
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 10": {
+                "full_mask": {
+                  "right rib 10": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_right_10",
+                        "id": 113
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_right_10",
+                        "id": 102
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 11": {
+                "full_mask": {
+                  "right rib 11": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_right_11",
+                        "id": 114
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_right_11",
+                        "id": 103
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 12": {
+                "full_mask": {
+                  "right rib 12": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_right_12",
+                        "id": 115
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_right_12",
+                        "id": 104
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 2": {
+                "full_mask": {
+                  "right rib 2": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_right_2",
+                        "id": 105
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_right_2",
+                        "id": 94
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 3": {
+                "full_mask": {
+                  "right rib 3": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_right_3",
+                        "id": 106
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_right_3",
+                        "id": 95
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 4": {
+                "full_mask": {
+                  "right rib 4": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_right_4",
+                        "id": 107
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_right_4",
+                        "id": 96
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 5": {
+                "full_mask": {
+                  "right rib 5": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_right_5",
+                        "id": 108
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_right_5",
+                        "id": 97
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 6": {
+                "full_mask": {
+                  "right rib 6": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_right_6",
+                        "id": 109
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_right_6",
+                        "id": 98
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 7": {
+                "full_mask": {
+                  "right rib 7": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_right_7",
+                        "id": 110
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_right_7",
+                        "id": 99
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 8": {
+                "full_mask": {
+                  "right rib 8": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_right_8",
+                        "id": 111
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_right_8",
+                        "id": 100
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              },
+              "rib 9": {
+                "full_mask": {
+                  "right rib 9": {
+                    "SAT": [],
+                    "TS": [
+                      {
+                        "name": "rib_right_9",
+                        "id": 112
+                      }
+                    ],
+                    "CADS": [
+                      {
+                        "name": "rib_right_9",
+                        "id": 101
+                      }
+                    ]
+                  }
+                },
+                "sub_organs": {}
+              }
+            }
+          }
+        }
+      },
+      "scapulae": {
+        "full_mask": {
+          "scapula": {
+            "SAT": [],
+            "TS": [],
+            "CADS": []
+          }
+        },
+        "sub_organs": {
+          "left scapula": {
+            "full_mask": {
+              "left scapula": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "scapula_left",
+                    "id": 71
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "scapula_left",
+                    "id": 62
+                  }
+                ]
+              }
+            },
+            "sub_organs": {}
+          },
+          "right scapula": {
+            "full_mask": {
+              "right scapula": {
+                "SAT": [],
+                "TS": [
+                  {
+                    "name": "scapula_right",
+                    "id": 72
+                  }
+                ],
+                "CADS": [
+                  {
+                    "name": "scapula_right",
+                    "id": 63
+                  }
+                ]
+              }
+            },
+            "sub_organs": {}
+          }
+        }
+      },
+      "sacrum": {
+        "full_mask": {
+          "sacrum": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "sacrum",
+                "id": 25
+              }
+            ],
+            "CADS": [
+              {
+                "name": "sacrum",
+                "id": 70
+              }
+            ]
+          }
+        },
+        "sub_organs": {}
+      },
+      "sternum": {
+        "full_mask": {
+          "sternum": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "sternum",
+                "id": 116
+              }
+            ],
+            "CADS": [
+              {
+                "name": "sternum",
+                "id": 115
+              }
+            ]
+          }
+        },
+        "sub_organs": {}
+      }
+    }
+  },
+  "Liver": {
+    "full_mask": {
+      "liver": {
+        "SAT": [],
+        "TS": [
+          {
+            "name": "liver",
+            "id": 5
+          }
+        ],
+        "CADS": [
+          {
+            "name": "liver",
+            "id": 5
+          }
+        ]
+      }
+    },
+    "sub_organs": {
+      "lobes": {
+        "full_mask": {
+          "caudate lobe": {
+            "SAT": [],
+            "TS": [],
+            "CADS": []
+          },
+          "left liver lobe": {
+            "SAT": [],
+            "TS": [],
+            "CADS": []
+          },
+          "right liver lobe": {
+            "SAT": [],
+            "TS": [],
+            "CADS": []
+          }
+        },
+        "sub_organs": {
+          "caudate lobe": {
+            "full_mask": {
+              "caudate lobe": {
+                "SAT": [],
+                "TS": [],
+                "CADS": []
+              }
+            },
+            "sub_organs": {}
+          },
+          "left liver lobe": {
+            "full_mask": {
+              "left liver lobe": {
+                "SAT": [],
+                "TS": [],
+                "CADS": []
+              }
+            },
+            "sub_organs": {}
+          },
+          "right liver lobe": {
+            "full_mask": {
+              "right liver lobe": {
+                "SAT": [],
+                "TS": [],
+                "CADS": []
+              }
+            },
+            "sub_organs": {}
+          }
+        }
+      }
+    }
+  },
+  "Spleen": {
+    "full_mask": {
+      "spleen": {
+        "SAT": [],
+        "TS": [
+          {
+            "name": "spleen",
+            "id": 1
+          }
+        ],
+        "CADS": [
+          {
+            "name": "spleen",
+            "id": 1
+          }
+        ]
+      }
+    },
+    "sub_organs": {}
+  },
+  "Stomach": {
+    "full_mask": {
+      "stomach": {
+        "SAT": [],
+        "TS": [
+          {
+            "name": "stomach",
+            "id": 6
+          }
+        ],
+        "CADS": [
+          {
+            "name": "stomach",
+            "id": 6
+          }
+        ]
+      }
+    },
+    "sub_organs": {}
+  },
+  "Adrenal glands": {
+    "full_mask": {
+      "adrenal gland": {
+        "SAT": [],
+        "TS": [],
+        "CADS": []
+      }
+    },
+    "sub_organs": {
+      "left adrenal gland": {
+        "full_mask": {
+          "left adrenal gland": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "adrenal_gland_left",
+                "id": 9
+              }
+            ],
+            "CADS": [
+              {
+                "name": "adrenal_gland_left",
+                "id": 12
+              }
+            ]
+          }
+        },
+        "sub_organs": {}
+      },
+      "right adrenal gland": {
+        "full_mask": {
+          "right adrenal gland": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "adrenal_gland_right",
+                "id": 8
+              }
+            ],
+            "CADS": [
+              {
+                "name": "adrenal_gland_right",
+                "id": 11
+              }
+            ]
+          }
+        },
+        "sub_organs": {}
+      }
+    }
+  },
+  "Kidneys": {
+    "full_mask": {
+      "kidney": {
+        "SAT": [],
+        "TS": [],
+        "CADS": []
+      }
+    },
+    "sub_organs": {
+      "left kidney": {
+        "full_mask": {
+          "left kidney": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "kidney_left",
+                "id": 3
+              }
+            ],
+            "CADS": [
+              {
+                "name": "kidney_left",
+                "id": 3
+              }
+            ]
+          }
+        },
+        "sub_organs": {}
+      },
+      "right kidney": {
+        "full_mask": {
+          "right kidney": {
+            "SAT": [],
+            "TS": [
+              {
+                "name": "kidney_right",
+                "id": 2
+              }
+            ],
+            "CADS": [
+              {
+                "name": "kidney_right",
+                "id": 2
+              }
+            ]
+          }
+        },
+        "sub_organs": {}
+      }
+    }
+  },
+  "Pancreas": {
+    "full_mask": {
+      "pancreas": {
+        "SAT": [],
+        "TS": [
+          {
+            "name": "pancreas",
+            "id": 7
+          }
+        ],
+        "CADS": [
+          {
+            "name": "pancreas",
+            "id": 10
+          }
+        ]
+      }
+    },
+    "sub_organs": {}
+  }
+}
